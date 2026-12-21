@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "llama.cpp/llama-3.2-3b-instruct",
+  "provider": {
+    "llama.cpp": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "llama.cpp (local)",
+      "options": { "baseURL": "http://127.0.0.1:8081/v1" },
+      "models": {
+        "llama-3.2-3b-instruct": { "name": "Llama 3.2 3B Instruct (local)" }
+      }
+    }
+  }
+}
